@@ -1,0 +1,83 @@
+.form-create-product{
+	background-color: #fff;
+    height: calc(100vh);
+    width: calc( 100% - 250px);
+ 	position: fixed;
+ 	z-index: 2000;
+ 	top: 0; 
+ 	right: -3000px;
+ 	transition: right .5s ease;	
+ 	&.show{
+ 		 
+ 		right: 0;
+ 	}
+}
+.chartist-tooltip{ position: absolute; background: rgba(0,0,0,0.6); color: white; padding: 0px 10px; border-radius: 5px; }
+.content-header{
+	padding: 2px;
+}
+.full-height{
+	height: 100%;
+}
+.v-data-table > .v-data-table__wrapper > table > tbody > tr > td, .v-data-table > .v-data-table__wrapper > table > thead > tr > td, .v-data-table > .v-data-table__wrapper > table > tfoot > tr > td{
+	height: 44px;
+}
+.theme--light.v-data-table > .v-data-table__wrapper > table > tbody > tr > td:not(.v-data-table__mobile-row), .theme--light.v-data-table > .v-data-table__wrapper > table > tbody > tr > th:not(.v-data-table__mobile-row){
+	 border: thin solid rgba(0, 0, 0, 0.12);
+}
+.theme--light.v-data-table > .v-data-table__wrapper > table > thead > tr:last-child > th{
+	 border: thin solid rgba(0, 0, 0, 0.12);
+}
+.list-group-attribute{
+	padding: 10px ;
+	margin: 10px 0;
+	background: #fff;
+	height: 100%;
+}
+ 
+.v-btn:focus{
+	outline: none;
+}
+
+.column_not_use{
+	background: #ccc;
+	opacity: 0.8
+}
+.column_not_use .list-group-item{
+	background: #ccc;
+}
+.list-group-column{
+	padding: 5px;
+	height: 100%;
+	background: #ddd;
+}
+.theme--light.v-data-table{
+	color: #000
+}
+html{
+	font-size: 15px !important;
+}
+.header-title h1{
+	font-size: 1.5rem;
+}
+.border-radius-left-remove{
+	border-bottom-left-radius: 0;
+	border-top-left-radius: 0;
+}
+
+.border-radius-right-remove{
+	border-bottom-right-radius: 0;
+	border-top-right-radius: 0;
+}
+.no-padding-left{
+	padding-left: 0;
+} 
+.container{
+	padding: 0 10px;
+}
+ 
+
+	.container {
+	    max-width: 100%;
+	}
+ 

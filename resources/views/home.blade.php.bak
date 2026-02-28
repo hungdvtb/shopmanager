@@ -1,0 +1,18 @@
+@extends('layouts.mainlayout')
+ 
+@section('title', 'Quản lý tài khoản')
+ 
+
+@section('content') 
+	<div id="application"> 
+		<account-list></account-list>
+	</div>
+ 
+@stop
+
+@section('css') 
+@stop
+
+@section('js')  
+	 
+@stop
